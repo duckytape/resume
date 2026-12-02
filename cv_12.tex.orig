@@ -19,7 +19,7 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\documentclass[a4paper]{deedy-resume} % Use US Letter paper (letterpaper), change to a4paper for A4
+\documentclass[a4paper]{deedy-resume-onepage} % Use US Letter paper (letterpaper), change to a4paper for A4
 
 \begin{document}
 
@@ -38,7 +38,7 @@ Enthusiastic Person % Your contact information
 %	LEFT COLUMN
 %----------------------------------------------------------------------------------------
 
-\begin{minipage}[t]{0.33\textwidth} % The left column takes up 33% of the text width of the page
+\begin{minipage}[t]{0.66\textwidth} % The left column takes up 33% of the text width of the page
 
 %------------------------------------------------
 % Education
@@ -53,11 +53,6 @@ Enthusiastic Person % Your contact information
 \location{Expected Feb 2018,  Australia}
 Previous: B.Sc \& B.Comp at UTAS\\
 Past Majors in Games Technology and Geographic Information Systems \\
-=======
-\location{May 2018 | Melbourne, AUS}
-\location{Previously B.Sc \& B.Comp at University of Tasmania | Hobart, AUS}
-Previous Majors in Games Technology and Geographic Information Systems \\
->>>>>>> Stashed changes
 %President of Computing Society %\textbullet{}
 %Marketing and Sponsorship Manager for UTAS Robogals \textbullet{}
 %Presenter at Edge Radio \textbullet{}
@@ -126,9 +121,11 @@ English, Sciences, Philosophy, Maths, Japanese \\
 %Gitbook:// \href{https:duckytape.gitbooks.io//}{\bf duckytape} \\
 
 %\sectionspace % Some whitespace after the section
+=======
+>>>>>>> master:cv_12.tex
 
 %------------------------------------------------
-% Coursework / Presentations
+% Experience
 %------------------------------------------------
 
 %\section{Presentations}
@@ -184,19 +181,6 @@ Japanese {\footnotesize \textit{\textbf{(Conversational)}}} \\
 
 \sectionspace % Some whitespace after the section
 
-%----------------------------------------------------------------------------------------
-
-\end{minipage} % The end of the left column
-\hfill
-%
-%----------------------------------------------------------------------------------------
-%	RIGHT COLUMN
-%----------------------------------------------------------------------------------------
-%
-\begin{minipage}[t]{0.66\textwidth} % The right column takes up 66% of the text width of the page
-
-%------------------------------------------------
-% Experience
 %------------------------------------------------
 
 \section{Experience}
@@ -218,12 +202,12 @@ Main tech used: \textbullet{} Python \textbullet{} HTML/CSS/JS \textbullet{} Ama
 %------------------------------------------------
 
 \runsubsection{Takeflight}
-\descript{| Web Applications Engineer}
+\descript{Web Applications Engineer}
 
 \location{March 2015 – July 2017, Hobart, AUS}
 \vspace{\topsep} % Hacky fix for awkward extra vertical space
 \begin{tightitemize}
-\item Worked in a small team in both backend and frontend.
+\item Worked in a small team in both backend and frontend web development.
 \item Documentation of internal tools \& client support documentation.
 \item Promoted takeflight and it's work through conferences and talks on tools.
 \end{tightitemize}
@@ -234,7 +218,7 @@ Main tech used: \textbullet{} Django (python) \textbullet{} Wagtail (CMS) \textb
 %------------------------------------------------
 
 \runsubsection{University of Tasmania}
-\descript{| Telephony Technician}
+\descript{Telephony Technician}
 
 \location{May 2014 – January 2015, Hobart, AUS}
 \begin{tightitemize}
@@ -249,19 +233,19 @@ Main tech used: \textbullet{} Unix
 
 %------------------------------------------------
 
-\runsubsection{Python in Schools Workshop}
-\descript{| Founder}
+%\runsubsection{Python in Schools Workshop}
+%\descript{| Founder}
 
 \location{March 2014,  Tasmania, Australia}
 \begin{tightitemize}
 \item Created online resources for teaching children about computers and coding.
 \item Created modular sprite based game in python using pygame. %This was to be used and modified by participants and was thus well documented readable.
 %\item Hosted workshops with schools and other family oriented organisations. \\
-\item Recruited and trained volunteers to be mentors and help in these workshops \\
-\end{tightitemize}
-Main tech used: \textbullet{} Gitbook \textbullet{} Python \textbullet{} Pygame
+%\item Recruited and trained volunteers to be mentors and help in these workshops \\
+%\end{tightitemize}
+%Main tech used: \textbullet{} Gitbook \textbullet{} Python \textbullet{} Pygame
 
-\sectionspace % Some whitespace after the section
+%\sectionspace % Some whitespace after the section
 
 %------------------------------------------------
 % Projects
@@ -269,8 +253,25 @@ Main tech used: \textbullet{} Gitbook \textbullet{} Python \textbullet{} Pygame
 \sectionspace
 \section{Projects}
 
+\runsubsection{SpaceRater}
+\descript{Designer, Web Developer, and AR expert}
+
+\location{March 2018 | Karlsruhe, DE}
+Designed and partly implemented at the Open Codes Hackathon, this was a mobile AR experience for visualising peoples movements and feelings through 3D space.
+%Using Wifi Access Points and a users smartphones to visualising peoples movement and feelings through 3D space
+%application used a range of tracking and experience data to visualise peoples journey and experiences in 3D space.
+%This was all  accessible in a mobile browser for the user, and a content management system for the space owner.
+%This application would track users mobiles in 3D space as they moved through the exhibition, as well as allow users to rate different pieces.
+%Users could then see where they and others had been through a visualistion of a coloured line floating in 3D space.
+%People's experiences would be shown by a colour change in the line, using the ratings they had given.
+%I put together a web application with a content management system to allow space owners to change ratings, as well as the AR views.
+
+\sectionspace % Some whitespace after the section
+
+%------------------------------------------------
+
 \runsubsection{Binnable}
-\descript{| Captain}
+\descript{Captain}
 
 \location{Nov 2016, Santa Cruz, CA}
 After pitching a mobile application that used computer vision to educate and gamify recycling. % Binnable (then unnamed) was selected as one of the top 10 ideas for the weekend.
@@ -281,7 +282,7 @@ A team was then led to research and prototype the application. % At the end of 4
 %------------------------------------------------
 
 \runsubsection{Puzzle Cube}
-\descript{| Game Designer and Technical Writer}
+\descript{Game Designer and Technical Writer}
 
 \location{February 2016, Adelaide, AUS}
 %For the end of the augmented reality summer school a final project was made in a team of three. The puzzle cube was a physical cube with markers on each side and was originally designed to have escher like puzzles augmented inside the cube. However by the delivery of this project it had extended to have many different games augmented onto the cube.
@@ -291,30 +292,33 @@ The final project for AR summer school. Using a physical cube to augment games "
 %------------------------------------------------
 
 \runsubsection{AirCondor}
-\descript{| Frontend Developer and Map Wrangler}
+\descript{Frontend Developer and Map Wrangler}
 
-\location{July 2015, Hobart, AUS}
-An air conditioner recommendation app. Using processed air conditioner cooling data and energy ratings with an easy to use, and queryable frontend on it.
+\location{July 2015 | Hobart, AUS}
+An app with a queryable frontend to recommend air conditioners by location.
+%An air conditioner recommendation app. Using processed air conditioner cooling data and energy ratings with an easy to use, and queryable frontend on it.
 
 \sectionspace % Some whitespace after the section
 
 %------------------------------------------------
 
 \runsubsection{What is Gov?}
-\descript{| Data Wrangler}
+\descript{Data Wrangler}
 
-\location{July 2014, Hobart, AUS}
-An iOS game designed to educate players about agencies and roles of the Australian Government, using data on Commonwealth Government Agencies.
+\location{July 2014 | Hobart, AUS}
+an iOS game to learn about the agences and roles within the Aus Government.
+%An iOS game designed to educate players about agencies and roles of the Australian Government, using data on Commonwealth Government Agencies.
 
 \sectionspace % Some whitespace after the section
 
 %------------------------------------------------
 
 \runsubsection{Marvellous Ultimate Appliance}
-\descript{| Visual \& Game Designer}
+\descript{Visual \& Game Designer}
 
-\location{May 2013, Hobart, AUS}
-An electronic card game designed to help raise awareness of the energy consumed by common household appliances. Energy data is used to provide stats for cards.%representing each appliance in the E3 Program database.
+\location{May 2013 | Hobart, AUS}
+A virtual card game about energy consumption of household appliances.
+%An electronic card game designed to help raise awareness of the energy consumed by common household appliances. Energy data is used to provide stats for cards.%representing each appliance in the E3 Program database.
 \sectionspace % Some whitespace after the section
 
 %------------------------------------------------
@@ -349,6 +353,142 @@ An electronic card game designed to help raise awareness of the energy consumed 
 %2016 & Pyconau & Mental Health in Development\\
 %2016 & PAXaus & Panel: My Friends keep leaving and it's ruining boardgames day\\
 %\end{tabular}
+
+%\sectionspace % Some whitespace after the section
+
+%----------------------------------------------------------------------------------------
+
+
+\end{minipage} % The end of the left column
+\hfill
+%
+%----------------------------------------------------------------------------------------
+%	RIGHT COLUMN
+%----------------------------------------------------------------------------------------
+%
+\begin{minipage}[t]{0.33\textwidth} % The right column takes up 66% of the text width of the page
+
+
+%------------------------------------------------
+% Education
+%------------------------------------------------
+
+\section{Education}
+
+\subsection{RMIT}
+
+\descript{B.Tech}
+\location{May 2018 | Melbourne, AUS}
+\location{Previously B.Sc \& B.Comp at UTAS}
+Previous Majors in Games Technology and Geographic Information Systems \\
+%President of Computing Society %\textbullet{}
+%Marketing and Sponsorship Manager for UTAS Robogals \textbullet{}
+%Presenter at Edge Radio \textbullet{}
+%Treasurer of TAMS \textbullet{}
+%Delegate and Guide for White Water Rafting Club \textbullet{}
+%PC and Handheld Coordinator for DigiVisiPop
+
+\sectionspace % Some whitespace after the section
+
+%------------------------------------------------
+\hyphenpenalty 30000
+\subsection{University\hbox{ }of South~Australia}
+\hyphenpenalty 50
+
+\location{Summer 2016 | Adelaide, AUS}
+AR Summer school, co-run by DAQRI. \\
+%Introduction to research and techniques in AR using ARtoolkit.
+%Started Escher/Puzzle Cube Project \\
+
+\sectionspace % Some whitespace after the section
+
+%------------------------------------------------
+
+\subsection{The Friends' School}
+
+\location{Grad. Dec 2010 | Hobart, AUS}
+%English, Science, Philosophy, Maths, Japanese \\
+%Distinctions in National Maths and Science challenges \\
+%1st Women's Badminton, Hockey and Orienteering Teams \\
+%Marimba Ensemble, 2nd in National Percussion Eisteddfod \\
+%Jazz Band and Orchestra, Percussion and Clarinet \\
+%Sound and Lightning Technician for Drama, Ceramic Club \\
+
+\sectionspace % Some whitespace after the section
+
+%------------------------------------------------
+% Skills
+%------------------------------------------------
+
+\section{Skills}
+
+\subsection{Programming}
+
+\location{Most used:}
+%Python {\footnotesize \textit{\textbf{(esp. Django \& WagtailCMS)}}} \textbullet{} HTML/Jinja \textbullet{} CSS/SCSS \textbullet{}
+%C \textbullet{} \LaTeX\ \textbullet{} Java \\
+\textbullet{} C \textbullet{} Python {\footnotesize \textit{\textbf{(esp. Django \& WagtailCMS)}}} \\
+\textbullet{} HTML/Jinja \textbullet{} CSS/SCSS \textbullet{} \LaTeX\ \\
+\textbullet{} JavaScript {\footnotesize \textit{\textbf{(esp. AR.js, tracking.js, Aframe)}}} \\
+\sectionspace
+\location{Experimenting:}
+%JavaScript {\footnotesize \textit{\textbf{(esp. AR.js, tracking.js, Aframe)}}} \\ \textbullet{} C++ \textbullet{} C\# \textbullet{} Swift \\
+\textbullet{} C++ \textbullet{} C\# \textbullet{} ARKit \textbullet{} ARToolKit \\
+\textbullet{} Swift \textbullet{} Ruby {\footnotesize \textit{\textbf{(esp. Rails \& Sinatra)}}} \\
+\sectionspace
+\location{Other Tools:}
+%Unity3D \textbullet{} Xcode \textbullet{} Android studio \textbullet{} ArcGIS/QGIS
+%Emacs \textbullet{} vim \textbullet{} Wordpress \\
+\textbullet{} Unity3D \textbullet{} Godot \textbullet{} Emacs \\
+\textbullet{} Xcode \textbullet{} Android studio \textbullet{} vim \\
+\textbullet{} ArcGIS/QGIS \textbullet{} Wordpress \\
+\textbullet{} Amazon Alexa Flash Skills\\
+
+\sectionspace % Some whitespace after the section
+
+%------------------------------------------------
+% Coursework / Presentations
+%------------------------------------------------
+
+\section{Presentations}
+
+\subsection{Talks}
+\location{2017 | Nz.js conf}
+Augmenting Reality with JavaScript \\
+\location{2016 | OSCONeu}
+I just want to talk about wagtail... \\
+\location{2016 | BuzzConf}
+ARgh: Not so real monsters! \\
+\location{2016 | Pyconau}
+Mental Health in Development \\
+\subsection{Panels}
+\location{2016 | PAXaus}
+My Friends keep leaving and it's ruining boardgames day \\
+
+\sectionspace % Some whitespace after the section
+
+%------------------------------------------------
+% Links/Orgas and volunteering
+%------------------------------------------------
+
+\section{Volunteering}
+
+\subsection{With Organisational Role}
+Tasjam; Founder \textbullet{} Startup Tas; Committee \textbullet{} TUCS; President \textbullet{}
+ACS; Committee/YiTtas Chair \textbullet{} Girl Geek Coffees; Ambassador \textbullet{}
+linux.conf.au; Organiser \textbullet{} CompCon; Co-Founder \textbullet{}
+Robogals; Sponsorship and marketing manager \textbullet{} Django Girls; Workshop Org \\
+%\subsection{Volunteer}
+%PAXaus \textbullet{} Surprise Attack \textbullet{} GCAP \textbullet{} Unite \textbullet{}
+%pyconau \textbullet{} kiwipycon \textbullet{} BuzzConf
+
+
+%\section{Links}
+
+%Github:// \href{https://github.com/duckytape}{\bf duckytape} \\
+%LinkedIn:// \href{https://www.linkedin.com/in/eloiseducky}{\bf eloiseducky} \\
+%Twitter:// \href{https://twitter.com/ducky_tape}{\bf @ducky_tape} \\
+%Gitbook:// \href{https:duckytape.gitbooks.io//}{\bf duckytape} \\
 
 %\sectionspace % Some whitespace after the section
 
